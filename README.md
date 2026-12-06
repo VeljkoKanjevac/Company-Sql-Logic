@@ -1,21 +1,42 @@
 # Enterprise Database - Business Logic Queries
 
-## 📌 O Projektu
-Ovaj repozitorijum je deo pripreme za **ispit iz Baza Podataka**. Projekat simulira rad sa bazom podataka jednog preduzeća, fokusirajući se na poslovne procese, upravljanje zaposlenima, odeljenjima i platama.
+## 📌 About the Project
 
-## 🚀 Tehnologije
-* **SQL Server / MySQL**
-* **Relaciona baza podataka**
+This repository was created as part of the preparation for a 
+Database Systems exam. The project simulates a corporate 
+database environment, focusing on business processes, employee 
+management, departments, and payroll.
 
-## 📊 Pokriveni SQL koncepti
-- **Upravljanje hijerarhijom:** Veze između zaposlenih i sektora.
-- **Finansijski izveštaji:** Proračuni plata, bonusa i troškova po odeljenjima.
-- **Administracija:** Ažuriranje podataka o zaposlenima i projektima.
-- **Napredno filtriranje:** Pronalaženje top-performer zaposlenih i analiza radnih sati.
+## 🚀 Technologies
 
-## 📝 Struktura fajlova
-- `company-schema.sql`: Skripta za generisanje tabela i relacija.
-- `company-queries.sql`: Rešenja ispitnih zadataka sa fokusom na poslovnu logiku.
+- Microsoft SQL Server / MySQL
+- Relational Database Management Systems (RDBMS)
 
-## 🎓 Svrha
-Radovi u ovom repozitorijumu su edukativnog karaktera i služe kao demonstracija poznavanja relacionih baza podataka i pisanja optimizovanih kverija za potrebe fakultetskih ispitnih rokova.
+## 📊 SQL Concepts Covered
+
+- **Organizational Hierarchy:** Managing relationships between 
+  employees and departments.
+- **Financial Reporting:** Calculating salaries, bonuses, 
+  and departmental expenses.
+- **Data Administration:** Updating and maintaining employee 
+  and project records.
+- **Advanced Filtering and Data Analysis:** Identifying 
+  top-performing employees and analyzing working hours.
+
+## 📝 Repository Structure
+
+- `company-schema.sql` – SQL script for creating database 
+  tables and defining relationships.
+- `company-queries.sql` – Solutions to exam-related SQL 
+  tasks focused on business logic.
+
+## 🎓 Project Purpose
+
+This project was developed for educational purposes to 
+demonstrate practical knowledge of relational databases, 
+business logic, data analysis, and SQL query optimization.
+
+The repository contains solutions to academic exam tasks 
+that simulate real-world business scenarios and demonstrate 
+the application of SQL in enterprise data management 
+and reporting.
